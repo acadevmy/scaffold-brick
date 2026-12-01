@@ -4,12 +4,6 @@ packages:
 
 autoInstallPeers: true
 
-requiredScripts:
-  - build
-  - test
-  - lint
-  - lint:fix
-
 supportedArchitectures:
   os:
     - win32
