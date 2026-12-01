@@ -1,3 +1,19 @@
+# 0.3.0
+
+- Tool di commit e release aggiornati: commitlint 21.3.0, husky 9.1.7,
+  semantic-release 25 con `@semantic-release/changelog` 7, `exec` 7 e `git`
+  11, nx 24.1.0, pnpm 12.25.1.
+- `engines.node` diventa `^22.22.2 || >=24.15.0`, il minimo richiesto da
+  `@semantic-release/changelog` 7 e `@semantic-release/git` 11.
+- Hook di husky senza le righe `husky.sh`, deprecate in husky 9.1 e rimosse in
+  husky 10.
+- Tolto `requiredScripts` da `pnpm-workspace.yaml`: lo scaffold non impone
+  script alle brick, e le applicazioni Directus e Cypress non hanno `build` o
+  `test`. Gli script di root usano `nx run-many`, che salta i progetti senza
+  quel target.
+- dotenv 18 e `@dotenv-run/core` 1.3.8. dotenv 18 non legge più `.env.vault`:
+  lo scaffold usa `@dotenv-run/core`, che ha il suo dotenv 16.
+
 # 0.2.0
 
 - pnpm 12 (`packageManager: pnpm@12.16.1`) e Node.js `>=22.12.0`, richiesti
